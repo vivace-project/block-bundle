@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
-  <file source-language="en" target-language="nl" datatype="plaintext" original="file.ext">
+  <file source-language="en" target-language="de" datatype="plaintext" original="file.ext">
     <body>
-      <trans-unit id="sonata.block.service.container">
-        <source>sonata.block.service.container</source>
+      <trans-unit id="vivace.block.service.container">
+        <source>vivace.block.service.container</source>
         <target>Container</target>
       </trans-unit>
-      <trans-unit id="sonata.block.service.text">
-        <source>sonata.block.service.text</source>
-        <target>Simpele tekst</target>
+      <trans-unit id="vivace.block.service.text">
+        <source>vivace.block.service.text</source>
+        <target>Einfacher Text</target>
       </trans-unit>
-      <trans-unit id="sonata.block.service.rss">
-        <source>sonata.block.service.rss</source>
-        <target>RSS feed</target>
+      <trans-unit id="vivace.block.service.rss">
+        <source>vivace.block.service.rss</source>
+        <target>RSS Feed</target>
       </trans-unit>
-      <trans-unit id="sonata.block.service.menu">
-        <source>sonata.block.service.menu</source>
-        <target>Menu</target>
+      <trans-unit id="vivace.block.service.menu">
+        <source>vivace.block.service.menu</source>
+        <target>Menü</target>
       </trans-unit>
-      <trans-unit id="sonata.block.service.template">
-        <source>sonata.block.service.template</source>
+      <trans-unit id="vivace.block.service.template">
+        <source>vivace.block.service.template</source>
         <target>Template</target>
       </trans-unit>
       <trans-unit id="form.label_template">
@@ -28,7 +28,7 @@
       </trans-unit>
       <trans-unit id="form.label_content">
         <source>form.label_content</source>
-        <target>Inhoud</target>
+        <target>Inhalt</target>
       </trans-unit>
       <trans-unit id="form.label_url">
         <source>form.label_url</source>
@@ -36,7 +36,7 @@
       </trans-unit>
       <trans-unit id="form.label_title">
         <source>form.label_title</source>
-        <target>Title</target>
+        <target>Titel</target>
       </trans-unit>
       <trans-unit id="form.label_code">
         <source>form.label_code</source>
@@ -48,7 +48,7 @@
       </trans-unit>
       <trans-unit id="form.label_class">
         <source>form.label_class</source>
-        <target>CSS Class</target>
+        <target>CSS Klasse</target>
       </trans-unit>
       <trans-unit id="form.label_menu_name">
         <source>form.label_menu_name</source>
@@ -56,31 +56,31 @@
       </trans-unit>
       <trans-unit id="form.label_safe_labels">
         <source>form.label_safe_labels</source>
-        <target>Veilige labels</target>
+        <target>Sichere Bezeichner</target>
       </trans-unit>
       <trans-unit id="form.label_current_class">
         <source>form.label_current_class</source>
-        <target>Huidige CSS Class</target>
+        <target>Aktuelle CSS Klasse</target>
       </trans-unit>
       <trans-unit id="form.label_first_class">
         <source>form.label_first_class</source>
-        <target>Eerste CSS Class</target>
+        <target>Erste CSS Klasse</target>
       </trans-unit>
       <trans-unit id="form.label_last_class">
         <source>form.label_last_class</source>
-        <target>Laatste CSS Class</target>
+        <target>Letzte CSS Klasse</target>
       </trans-unit>
       <trans-unit id="form.label_menu_template">
         <source>form.label_menu_template</source>
-        <target>Menu Template</target>
+        <target>Menü Template</target>
       </trans-unit>
       <trans-unit id="form.label_translation_domain">
         <source>form.label_translation_domain</source>
-        <target>Vertaling domein</target>
+        <target>Übersetzungsdatei</target>
       </trans-unit>
       <trans-unit id="form.label_icon">
         <source>form.label_icon</source>
-        <target>Icoon</target>
+        <target>Icon</target>
       </trans-unit>
     </body>
   </file>

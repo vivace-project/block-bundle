@@ -3,17 +3,19 @@
 declare(strict_types=1);
 
 /*
- * This file is part of the Sonata Project package.
+ * This file is part of the Vivace project.
  *
+ * For the full copyright and license information, please view
+ * the LICENSE file that was distributed with this source code.
+ *
+ * ---------------------------------------------------------------
+ *
+ * Originally part of the Sonata Project package.
  * (c) Thomas Rabaix <thomas.rabaix@sonata-project.org>
- *
- * For the full copyright and license information, please view the LICENSE
- * file that was distributed with this source code.
  */
 
-namespace Sonata\BlockBundle\DependencyInjection;
+namespace Vivace\BlockBundle\DependencyInjection;
 
-use Sonata\BlockBundle\Profiler\DataCollector\BlockDataCollector;
 use Symfony\Component\Config\Definition\ConfigurationInterface;
 use Symfony\Component\Config\Definition\Processor;
 use Symfony\Component\Config\FileLocator;
@@ -22,11 +24,12 @@ use Symfony\Component\DependencyInjection\Definition;
 use Symfony\Component\DependencyInjection\Extension\Extension;
 use Symfony\Component\DependencyInjection\Loader\PhpFileLoader;
 use Symfony\Component\DependencyInjection\Reference;
+use Vivace\BlockBundle\Profiler\DataCollector\BlockDataCollector;
 
 /**
  * @author Thomas Rabaix <thomas.rabaix@sonata-project.org>
  */
-final class SonataBlockExtension extends Extension
+final class VivaceBlockExtension extends Extension
 {
     /**
      * @param mixed[] $config
@@ -40,7 +43,7 @@ final class SonataBlockExtension extends Extension
         if (isset($bundles['SonataPageBundle'])) {
             $defaultTemplates['SonataPageBundle default template'] = '@SonataPage/Block/block_container.html.twig';
         } else {
-            $defaultTemplates['SonataBlockBundle default template'] = '@SonataBlock/Block/block_container.html.twig';
+            $defaultTemplates['VivaceBlockBundle default template'] = '@VivaceBlock/Block/block_container.html.twig';
         }
 
         if (isset($bundles['SonataSeoBundle'])) {
@@ -83,17 +86,17 @@ final class SonataBlockExtension extends Extension
                 $config['templates']['block_base'] = '@SonataPage/Block/block_base.html.twig';
                 $config['templates']['block_container'] = '@SonataPage/Block/block_container.html.twig';
             } else {
-                $config['templates']['block_base'] = '@SonataBlock/Block/block_base.html.twig';
-                $config['templates']['block_container'] = '@SonataBlock/Block/block_container.html.twig';
+                $config['templates']['block_base'] = '@VivaceBlock/Block/block_base.html.twig';
+                $config['templates']['block_container'] = '@VivaceBlock/Block/block_container.html.twig';
             }
         }
 
-        $container->getDefinition('sonata.block.twig.global')->replaceArgument(0, $config['templates']);
+        $container->getDefinition('vivace.block.twig.global')->replaceArgument(0, $config['templates']);
     }
 
     public function getNamespace(): string
     {
-        return 'http://sonata-project.com/schema/dic/block';
+        return 'https://vivace-project.org/schema/dic/block';
     }
 
     /**
@@ -101,9 +104,9 @@ final class SonataBlockExtension extends Extension
      */
     private function configureBlockContainers(ContainerBuilder $container, array $config): void
     {
-        $container->setParameter('sonata.block.container.types', $config['container']['types']);
+        $container->setParameter('vivace.block.container.types', $config['container']['types']);
 
-        $container->getDefinition('sonata.block.form.type.container_template')->replaceArgument(0, $config['container']['templates']);
+        $container->getDefinition('vivace.block.form.type.container_template')->replaceArgument(0, $config['container']['templates']);
     }
 
     /**
@@ -114,7 +117,7 @@ final class SonataBlockExtension extends Extension
         $container->setParameter($this->getAlias().'.blocks', $config['blocks']);
         $container->setParameter($this->getAlias().'.blocks_by_class', $config['blocks_by_class']);
 
-        $container->setAlias('sonata.block.context_manager', $config['context_manager']);
+        $container->setAlias('vivace.block.context_manager', $config['context_manager']);
     }
 
     /**
@@ -127,7 +130,7 @@ final class SonataBlockExtension extends Extension
             $types[] = $service;
         }
 
-        $container->setParameter('sonata_blocks.block_types', $types);
+        $container->setParameter('vivace_blocks.block_types', $types);
     }
 
     /**
@@ -151,7 +154,7 @@ final class SonataBlockExtension extends Extension
             }
         }
 
-        $container->setParameter('sonata_blocks.default_contexts', $defaults);
+        $container->setParameter('vivace_blocks.default_contexts', $defaults);
     }
 
     /**
@@ -159,7 +162,7 @@ final class SonataBlockExtension extends Extension
      */
     private function configureProfiler(ContainerBuilder $container, array $config): void
     {
-        $container->setAlias('sonata.block.renderer', 'sonata.block.renderer.default');
+        $container->setAlias('vivace.block.renderer', 'vivace.block.renderer.default');
 
         if (false === $config['profiler']['enabled']) {
             return;
@@ -169,10 +172,10 @@ final class SonataBlockExtension extends Extension
         $definition = new Definition(BlockDataCollector::class);
         $definition->setPublic(false);
         $definition->addTag('data_collector', ['id' => 'block', 'template' => $config['profiler']['template']]);
-        $definition->addArgument(new Reference('sonata.block.templating.helper'));
+        $definition->addArgument(new Reference('vivace.block.templating.helper'));
         $definition->addArgument($config['container']['types']);
 
-        $container->setDefinition('sonata.block.data_collector', $definition);
+        $container->setDefinition('vivace.block.data_collector', $definition);
     }
 
     /**
@@ -204,7 +207,7 @@ final class SonataBlockExtension extends Extension
             }
         }
 
-        $definition = $container->getDefinition('sonata.block.exception.strategy.manager');
+        $definition = $container->getDefinition('vivace.block.exception.strategy.manager');
         $definition->replaceArgument(1, $filters);
         $definition->replaceArgument(2, $renderers);
         $definition->replaceArgument(3, $blockFilters);

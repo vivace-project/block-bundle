@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
-  <file source-language="en" target-language="it" datatype="plaintext" original="file.ext">
+  <file source-language="en" datatype="plaintext" original="file.ext">
     <body>
-      <trans-unit id="sonata.block.service.container">
-        <source>sonata.block.service.container</source>
-        <target>Contenitore</target>
+      <trans-unit id="vivace.block.service.container">
+        <source>vivace.block.service.container</source>
+        <target>Container</target>
       </trans-unit>
-      <trans-unit id="sonata.block.service.text">
-        <source>sonata.block.service.text</source>
-        <target>Testo semplice</target>
+      <trans-unit id="vivace.block.service.text">
+        <source>vivace.block.service.text</source>
+        <target>Simple text</target>
       </trans-unit>
-      <trans-unit id="sonata.block.service.rss">
-        <source>sonata.block.service.rss</source>
-        <target>Feed RSS</target>
+      <trans-unit id="vivace.block.service.rss">
+        <source>vivace.block.service.rss</source>
+        <target>RSS feed</target>
       </trans-unit>
-      <trans-unit id="sonata.block.service.menu">
-        <source>sonata.block.service.menu</source>
+      <trans-unit id="vivace.block.service.menu">
+        <source>vivace.block.service.menu</source>
         <target>Menu</target>
       </trans-unit>
-      <trans-unit id="sonata.block.service.template">
-        <source>sonata.block.service.template</source>
+      <trans-unit id="vivace.block.service.template">
+        <source>vivace.block.service.template</source>
         <target>Template</target>
       </trans-unit>
       <trans-unit id="form.label_template">
@@ -28,7 +28,7 @@
       </trans-unit>
       <trans-unit id="form.label_content">
         <source>form.label_content</source>
-        <target>Contenuto</target>
+        <target>Content</target>
       </trans-unit>
       <trans-unit id="form.label_url">
         <source>form.label_url</source>
@@ -36,11 +36,11 @@
       </trans-unit>
       <trans-unit id="form.label_title">
         <source>form.label_title</source>
-        <target>Titolo</target>
+        <target>Title</target>
       </trans-unit>
       <trans-unit id="form.label_code">
         <source>form.label_code</source>
-        <target>Codice</target>
+        <target>Code</target>
       </trans-unit>
       <trans-unit id="form.label_layout">
         <source>form.label_layout</source>
@@ -48,39 +48,39 @@
       </trans-unit>
       <trans-unit id="form.label_class">
         <source>form.label_class</source>
-        <target>Classe CSS</target>
+        <target>CSS Class</target>
       </trans-unit>
       <trans-unit id="form.label_menu_name">
         <source>form.label_menu_name</source>
-        <target>Menù</target>
+        <target>Menu</target>
       </trans-unit>
       <trans-unit id="form.label_safe_labels">
         <source>form.label_safe_labels</source>
-        <target>Label sicure</target>
+        <target>Safe labels</target>
       </trans-unit>
       <trans-unit id="form.label_current_class">
         <source>form.label_current_class</source>
-        <target>Classe CSS corrente</target>
+        <target>Current CSS Class</target>
       </trans-unit>
       <trans-unit id="form.label_first_class">
         <source>form.label_first_class</source>
-        <target>Classe CSS primo el.</target>
+        <target>First CSS Class</target>
       </trans-unit>
       <trans-unit id="form.label_last_class">
         <source>form.label_last_class</source>
-        <target>Classe CSS ultimo el.</target>
+        <target>Last CSS Class</target>
       </trans-unit>
       <trans-unit id="form.label_menu_template">
         <source>form.label_menu_template</source>
-        <target>Template menu</target>
+        <target>Menu Template</target>
       </trans-unit>
       <trans-unit id="form.label_translation_domain">
         <source>form.label_translation_domain</source>
-        <target>Dominio traduzioni</target>
+        <target>Translation domain</target>
       </trans-unit>
       <trans-unit id="form.label_icon">
         <source>form.label_icon</source>
-        <target>Icona</target>
+        <target>Icon</target>
       </trans-unit>
     </body>
   </file>
